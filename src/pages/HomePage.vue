@@ -99,7 +99,7 @@
             },
             
             // Логика для удаления задачи        
-            async deleteTask() {
+            async deleteTask(id) {
                 if (confirm('Вы уверены, что хотите удалить эту задачу?')) {
                     await axios.delete('http://planer.be/index.php?id=' + id);
                     this.loadTitle()
