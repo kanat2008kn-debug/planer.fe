@@ -74,6 +74,8 @@
                 this.tasks = result.data.tasks
             },
             async addTaskc() {
+
+                console.log(this.deadlines)   // проверка
                 await axios.post('http://planer.be/index.php', {
                     name: this.name,
                     content: this.content,
